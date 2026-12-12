@@ -1,0 +1,26 @@
+{
+  "facts": [
+    { "id": "f1", "text": "My dog is called Biscuit and she is a golden retriever." },
+    { "id": "f2", "text": "I am allergic to peanuts and shellfish." },
+    { "id": "f3", "text": "My sister Maya lives in Toronto and works as a nurse." },
+    { "id": "f4", "text": "The quarterly report is due on the fifteenth of March." },
+    { "id": "f5", "text": "I prefer window seats when I fly and I always book vegetarian meals." },
+    { "id": "f6", "text": "Our home wifi router password was reset last Tuesday." },
+    { "id": "f7", "text": "I am learning Spanish with a tutor every Thursday evening." },
+    { "id": "f8", "text": "My car needs an oil change at forty thousand kilometres." },
+    { "id": "f9", "text": "The kitchen renovation budget is twelve thousand euros." },
+    { "id": "f10", "text": "I run five kilometres on Saturday mornings in the park." }
+  ],
+  "queries": [
+    { "q": "what is my dog's name and breed", "expect": "f1" },
+    { "q": "which foods am I allergic to", "expect": "f2" },
+    { "q": "where does my sister live and what does she do", "expect": "f3" },
+    { "q": "when is the quarterly report due", "expect": "f4" },
+    { "q": "do I like window or aisle seats on flights, and meals", "expect": "f5" },
+    { "q": "when did the router password change", "expect": "f6" },
+    { "q": "which day is my Spanish tutor lesson", "expect": "f7" },
+    { "q": "when does the car need an oil change", "expect": "f8" },
+    { "q": "how much money is set aside for the kitchen renovation", "expect": "f9" },
+    { "q": "what exercise do I do on weekends", "expect": "f10" }
+  ]
+}
